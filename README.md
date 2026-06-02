@@ -1,5 +1,8 @@
 Tugas Laravel 2 - Login Google dengan Laravel Socialite
 
+<img width="1600" height="724" alt="image" src="https://github.com/user-attachments/assets/bb951ae2-14cc-45c5-a3d6-8b8b18e60124" />
+
+
 Project ini merupakan aplikasi berbasis Laravel 12 yang mengimplementasikan sistem autentikasi Login Google menggunakan Laravel Socialite. Aplikasi memungkinkan user login menggunakan akun Google tanpa perlu registrasi manual.
 Daftar Isi:Deskripsi Project
 Fitur Utama
